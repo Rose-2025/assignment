@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="vieport" content="width=deice-width,  initial-scale=1.0">
+        <title>SIGN IN</title>
+        <link rel="stylesheet" href="assignment.css">
+
+    </head>
+    <body>
+        <div class="form-container">
+            <h2>Feedback form</h2>
+
+            <form>
+                <label for="full name">Full name:</label>
+                <input type="text", id="full name", name="full name", placeholder="full name" required><br><br>
+
+                <label for ="age">Age:</label>
+                <input type="number" id="age", name="age", placeholder="18" required><br><br>
+
+                <label for="email">Email Address/Phone number:</label>
+            <input 
+                type="email/tel"
+                id="email/phone" 
+                name="email/phone" 
+                placeholder="e.g. name@gmail.com"  
+                
+                required><br><br>
+
+            <label for="password">Password:</label>
+            <input 
+                type="password" 
+                id="password" 
+                name="password" 
+                placeholder="Enter your password"
+                title="Should include numbers, letters and symbols"><br><br>
+                
+
+
+                <label for="message">Message:</label><br>
+                <textarea id="message", name="message" row="5", placeholder="Type your message here" required></textarea><br><br>
+
+            
+
+            <button onclick="myfunction()">Submit</button>
+
+            
+                
+            </form>
+        </div>
+         <script src="assignment.js"></script>
+    </body>
+
+
+</html>
+
